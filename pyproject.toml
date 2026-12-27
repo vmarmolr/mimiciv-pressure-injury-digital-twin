@@ -1,0 +1,6 @@
+[project]
+name = "mimiciv-tfm"
+version = "0.1.0"
+
+[tool.setuptools]
+packages = ["src"]

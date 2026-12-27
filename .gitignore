@@ -1,0 +1,17 @@
+﻿data/
+models/
+*.pkl
+*.joblib
+*.csv.gz
+.ipynb_checkpoints/
+__pycache__/
+*.egg-info/
+
+*.csv
+*.parquet
+*.npy
+*.h5
+*.feather
+*.xlsx
+*.gz
+other/
